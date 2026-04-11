@@ -4,13 +4,16 @@ spring:
 
   datasource:
     master:
-      url: jdbc:mysql://localhost:3306/ql_vattu_master?useSSL=false
+      jdbc-url: jdbc:mysql://localhost:3306/ql_vattu?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
       username: root
-      password: your_password
-    node1: # Mô phỏng DB của chi nhánh 1
-      url: jdbc:mysql://localhost:3306/ql_vattu_node1?useSSL=false
+      password: Thanhhai
+      driver-class-name: com.mysql.cj.jdbc.Driver
+    node1:
+      jdbc-url: jdbc:mysql://localhost:3306/ql_vattu_node1?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
       username: root
-      password: your_password
+      password: Thanhhai
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
   jpa:
     hibernate:
       ddl-auto: update
@@ -18,7 +21,6 @@ spring:
     properties:
       hibernate:
         format_sql: true
-        dialect: org.hibernate.dialect.MySQL8Dialect
 
 server:
   port: 8080
