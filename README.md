@@ -1,5 +1,29 @@
-Hệ Thống Quản Lý Vật Tư - Học Phần CSDL Phân Tán (Nhóm 06)Chào mừng các bạn thành viên Nhóm 06 đến với dự án bài tập lớn. Đây là repository chính thức cho phần Backend của hệ thống. 🛠 Công Nghệ Sử DụngBackend: Spring Boot (Java 17/21).Database: MySQL (Sử dụng MySQL Workbench). Quản lý mã nguồn: Git & GitHub.🚦 Quy Trình Làm Việc (Git Flow) - BẮT BUỘC TUÂN THỦĐể tránh xung đột code và bảo vệ nhánh chính, team chúng ta sẽ làm việc theo quy trình sau:1. Nguyên Tắc VàngKHÔNG push trực tiếp vào nhánh main.KHÔNG push trực tiếp vào nhánh develop.Mọi thay đổi phải được thực hiện trên nhánh riêng và thông qua Pull Request (PR).2. Các bước nhận Task và CodeMỗi khi bắt đầu làm một chức năng mới (ví dụ: làm Login, làm Quản lý Vật liệu), hãy thực hiện:Cập nhật code mới nhất:Bashgit checkout develop
-git pull origin develop
-Tạo nhánh mới cho chức năng đó:Đặt tên nhánh theo cú pháp: feature/ten-cua-ban-ten-chuc-nangVí dụ: git checkout -b feature/nhat-quan-ly-vat-lieuCode và Commit:Hãy commit thường xuyên với message rõ ràng.Ví dụ: git commit -m "feat: thêm api lấy danh sách vật tư theo chi nhánh"Push nhánh lên GitHub:Bashgit push origin feature/ten-nhanh-cua-ban
-3. Tạo Pull Request (PR)Truy cập vào GitHub của dự án.Chọn New Pull Request.Base: develop ← Compare: feature/ten-nhanh-cua-ban.Mô tả ngắn gọn những gì bạn đã làm.Tag Leader (@your-github-username) vào để review. Sau khi Leader duyệt (Approve), code mới được gộp vào nhánh develop.💻 Hướng Dẫn Cài Đặt Cho Thành ViênClone dự án về máy:Bashgit clone <link-repo-cua-nhom>
-Cấu hình xuống dòng (Tránh lỗi conflict Mac/Windows):Nếu dùng Windows: git config --global core.autocrlf trueNếu dùng macOS/Linux: git config --global core.autocrlf inputCấu hình Database:Mở MySQL Workbench, tạo database tên là ql_vattu. Chỉnh sửa file src/main/resources/application.yml để khớp với username/password MySQL của máy bạn.Chạy ứng dụng:Mở project bằng IntelliJ IDEA hoặc Eclipse.Chạy class QuanlyvattuApplication.
+# 📦 Hệ Thống Quản Lý Vật Tư - Học Phần CSDL Phân Tán (Nhóm 06) [cite: 3, 4, 5]
+
+Chào mừng các bạn thành viên Nhóm 06 đến với dự án bài tập lớn. Đây là repository chính thức cho phần Backend của hệ thống. [cite: 7]
+
+## 🛠 Công Nghệ Sử Dụng
+* **Backend:** Spring Boot (Java).
+* **Database:** MySQL (Sử dụng MySQL Workbench).
+* **Quản lý mã nguồn:** Git & GitHub.
+
+---
+
+## 🚦 Quy Trình Làm Việc (Git Flow) - BẮT BUỘC TUÂN THỦ
+
+Để tránh xung đột code và bảo vệ nhánh chính, team chúng ta sẽ làm việc theo quy trình sau:
+
+### 1. Nguyên Tắc Vàng
+* **KHÔNG** push trực tiếp vào nhánh main.
+* **KHÔNG** push trực tiếp vào nhánh develop.
+* Mọi thay đổi phải được thực hiện trên **nhánh riêng** và thông qua **Pull Request (PR)**.
+
+### 2. Các bước nhận Task và Code
+Mỗi khi bắt đầu làm một chức năng mới, hãy thực hiện:
+
+1. **Cập nhật code mới nhất:**
+   git checkout develop
+   git pull origin develop
+
+2. **Tạo nhánh mới cho chức năng đó:**2. **Tạo nhánh mới cho chức năng đó:**2. **Tạo nhánh mới cho chức năng đó:**2. **Tạo nhánh mới cho chức năng đó:**2. **Tạo n Thành Viên (Nhóm 06) [cite: 7]
+
