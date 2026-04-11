@@ -25,5 +25,7 @@ Mỗi khi bắt đầu làm một chức năng mới, hãy thực hiện:
    git checkout develop
    git pull origin develop
 
-2. **Tạo nhánh mới cho chức năng đó:**2. **Tạo nhánh mới cho chức năng đó:**2. **Tạo nhánh mới cho chức năng đó:**2. **Tạo nhánh mới cho chức năng đó:**2. **Tạo n Thành Viên (Nhóm 06) [cite: 7]
-
+2. **Tạo nhánh mới cho chức năng đó:**
+   git checkout -b feature/ten-cua-ban-ten-chuc-nang
+3. **Push nhánh lên GitHub:**
+   git push origin feature/ten-nhanh-cua-ban
