@@ -3,12 +3,14 @@ spring:
     name: quanlyvattu
 
   datasource:
-    # Kết nối MySQL Workbench của bạn (hãy điền mật khẩu sql của mn vào chỗ password để kết nối với db)
-    url: jdbc:mysql://localhost:3306/ql_vattu?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
-    username: root
-    password: Thanhhai
-    driver-class-name: com.mysql.cj.jdbc.Driver
-
+    master:
+      url: jdbc:mysql://localhost:3306/ql_vattu_master?useSSL=false
+      username: root
+      password: your_password
+    node1: # Mô phỏng DB của chi nhánh 1
+      url: jdbc:mysql://localhost:3306/ql_vattu_node1?useSSL=false
+      username: root
+      password: your_password
   jpa:
     hibernate:
       ddl-auto: update
