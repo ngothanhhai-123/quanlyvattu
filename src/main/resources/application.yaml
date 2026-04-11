@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: quanlyvattu
+
+  datasource:
+    # Kết nối MySQL Workbench của bạn (hãy điền mật khẩu sql của mn vào chỗ password để kết nối với db)
+    url: jdbc:mysql://localhost:3306/ql_vattu?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: Thanhhai
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+server:
+  port: 8080
